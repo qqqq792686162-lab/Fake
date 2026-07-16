@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://accounts.google.com/signin",
+    "isPhishing": false,
+    "explanation": "Legitimate official root domain of Google account service."
+  },
+  {
+    "url": "https://www.paypal-secure.com/",
+    "isPhishing": true,
+    "explanation": "Fake hyphenated imitating domain to trick users into believing it’s PayPal official site.",
+    "highlightedHtml": "https://www.paypal-secure.com/"
+  },
+  {
+    "url": "https://www.amazon.com/login",
+    "isPhishing": false,
+    "explanation": "Official primary domain for Amazon e-commerce platform."
+  },
+  {
+    "url": "https://amazon-verify-account-login.com",
+    "isPhishing": true,
+    "explanation": "Counterfeit domain adding extra words to mimic Amazon official login page for credential theft.",
+    "highlightedHtml": "https://amazon-verify-account-login.com"
+  },
+  {
+    "url": "https://www.facebook.com",
+    "isPhishing": false,
+    "explanation": "Standard legitimate root domain of Meta Facebook service."
+  },
+  {
+    "url": "https://facebook-login-confirm-secure.top",
+    "isPhishing": true,
+    "explanation": "Unfamiliar top-level domain with fake descriptive words to disguise as Facebook security page.",
+    "highlightedHtml": "https://facebook-login-confirm-secure.top"
+  },
+  {
+    "url": "https://appleid.apple.com",
+    "isPhishing": false,
+    "explanation": "Official Apple ID management subdomain under apple.com root domain."
+  },
+  {
+    "url": "https://apple-id-verify-support.xyz",
+    "isPhishing": true,
+    "explanation": "Fake domain using apple-related keywords on untrusted .xyz suffix for phishing Apple account passwords.",
+    "highlightedHtml": "https://apple-id-verify-support.xyz"
+  }
+]
